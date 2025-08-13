@@ -1,0 +1,64 @@
+2025-08-13 21:10:37,296 - INFO - Starting EMA Alert System...
+2025-08-13 21:10:37,355 - INFO - Starting market scan...
+2025-08-13 21:10:37,355 - INFO - Analyzing RELIANCE (Indian Stock)
+2025-08-13 21:10:40,254 - INFO - Analyzing TCS (Indian Stock)
+2025-08-13 21:10:42,658 - INFO - Analyzing INFY (Indian Stock)
+2025-08-13 21:10:46,346 - INFO - Analyzing HDFCBANK (Indian Stock)
+2025-08-13 21:10:48,733 - INFO - Analyzing ICICIBANK (Indian Stock)
+2025-08-13 21:10:50,921 - INFO - Analyzing SBIN (Indian Stock)
+2025-08-13 21:10:52,872 - INFO - Analyzing HINDUNILVR (Indian Stock)
+2025-08-13 21:10:55,161 - INFO - Analyzing ITC (Indian Stock)
+2025-08-13 21:10:57,446 - INFO - Analyzing BHARTIARTL (Indian Stock)
+2025-08-13 21:10:59,445 - INFO - Analyzing ASIANPAINT (Indian Stock)
+2025-08-13 21:11:01,541 - INFO - Analyzing BTC/USDT (Cryptocurrency)
+2025-08-13 21:11:06,757 - INFO - Analyzing ETH/USDT (Cryptocurrency)
+2025-08-13 21:11:08,380 - INFO - Analyzing BNB/USDT (Cryptocurrency)
+2025-08-13 21:11:09,987 - INFO - Analyzing XRP/USDT (Cryptocurrency)
+2025-08-13 21:11:11,598 - INFO - Analyzing ADA/USDT (Cryptocurrency)
+2025-08-13 21:11:13,229 - INFO - Analyzing DOGE/USDT (Cryptocurrency)
+2025-08-13 21:11:14,854 - INFO - Analyzing SOL/USDT (Cryptocurrency)
+2025-08-13 21:11:16,480 - INFO - Analyzing TRX/USDT (Cryptocurrency)
+2025-08-13 21:11:18,101 - INFO - Analyzing MATIC/USDT (Cryptocurrency)
+2025-08-13 21:11:19,730 - INFO - Analyzing DOT/USDT (Cryptocurrency)
+2025-08-13 21:11:21,353 - INFO - Analyzing GC=F (Commodity)
+2025-08-13 21:11:23,723 - INFO - Market scan completed. Processed: 21, Signals: 0, Errors: 0
+2025-08-13 21:11:23,724 - INFO - Scan completed successfully: {'processed': 21, 'errors': 0, 'signals': 0}
+2025-08-13 21:28:28,428 - INFO - Starting EMA Alert System...
+2025-08-13 21:28:28,485 - INFO - Sending startup notification...
+2025-08-13 21:28:29,676 - INFO - Message sent successfully to Telegram
+2025-08-13 21:28:29,681 - INFO - Startup notification sent successfully
+2025-08-13 21:28:29,681 - INFO - Starting market scan...
+2025-08-13 21:28:29,682 - INFO - Analyzing RELIANCE (Indian Stock)
+2025-08-13 21:28:32,364 - INFO - Analyzing TCS (Indian Stock)
+2025-08-13 21:28:34,213 - INFO - Analyzing INFY (Indian Stock)
+2025-08-13 21:28:36,009 - INFO - Analyzing HDFCBANK (Indian Stock)
+2025-08-13 21:28:38,064 - INFO - Analyzing ICICIBANK (Indian Stock)
+2025-08-13 21:28:40,199 - INFO - Analyzing SBIN (Indian Stock)
+2025-08-13 21:28:42,387 - INFO - Analyzing HINDUNILVR (Indian Stock)
+2025-08-13 21:28:44,386 - INFO - Analyzing ITC (Indian Stock)
+2025-08-13 21:28:46,677 - INFO - Analyzing BHARTIARTL (Indian Stock)
+2025-08-13 21:28:49,031 - INFO - Analyzing ASIANPAINT (Indian Stock)
+2025-08-13 21:28:51,106 - INFO - Analyzing BTC/USDT (Cryptocurrency)
+2025-08-13 21:28:56,287 - INFO - Analyzing ETH/USDT (Cryptocurrency)
+2025-08-13 21:28:57,924 - INFO - Analyzing BNB/USDT (Cryptocurrency)
+2025-08-13 21:28:59,522 - INFO - Analyzing XRP/USDT (Cryptocurrency)
+2025-08-13 21:29:01,141 - INFO - Analyzing ADA/USDT (Cryptocurrency)
+2025-08-13 21:29:02,772 - INFO - Analyzing DOGE/USDT (Cryptocurrency)
+2025-08-13 21:29:04,382 - INFO - Analyzing SOL/USDT (Cryptocurrency)
+2025-08-13 21:29:06,007 - INFO - Analyzing TRX/USDT (Cryptocurrency)
+2025-08-13 21:29:07,631 - INFO - Analyzing MATIC/USDT (Cryptocurrency)
+2025-08-13 21:29:09,258 - INFO - Analyzing DOT/USDT (Cryptocurrency)
+2025-08-13 21:29:10,881 - INFO - Analyzing GC=F (Commodity)
+2025-08-13 21:29:12,868 - INFO - Market scan completed. Processed: 21, Signals: 0, Errors: 0
+2025-08-13 21:29:12,868 - INFO - Sending scan summary...
+2025-08-13 21:29:14,003 - INFO - Message sent successfully to Telegram
+2025-08-13 21:29:14,004 - INFO - Scan summary sent successfully
+2025-08-13 21:29:14,005 - INFO - Scan completed successfully: {'processed': 21, 'errors': 0, 'signals': 0}
+2025-08-13 21:33:00,553 - INFO - Message sent successfully to Telegram
+2025-08-13 21:33:00,554 - INFO - Startup notification sent successfully
+2025-08-13 21:33:00,556 - INFO -    • Stock scans: Every 15 minutes during market hours
+2025-08-13 21:33:00,557 - INFO -    • Crypto scans: Every 10 minutes (24/7 with restrictions)
+2025-08-13 21:33:00,557 - INFO -    • Daily status: 9:00 AM IST
+2025-08-13 21:33:15,587 - INFO - System stopped by user
+2025-08-13 21:35:19,724 - INFO - Starting EMA Alert System...
+2025-08-13 21:35:19,778 - INFO - Sending startup notification...
